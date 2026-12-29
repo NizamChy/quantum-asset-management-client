@@ -1,0 +1,4 @@
+dist
+.firebase
+public
+package-lock.json
